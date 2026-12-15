@@ -1,0 +1,30 @@
+# Ren'Py 运行时生成的编译缓存与日志，不需要提交
+*.rpyc
+*.rpymc
+game/cache/
+game/saves/
+log.txt
+traceback.txt
+errors.txt
+
+# 打包产物（改用 GitHub Releases 分发，不进仓库）
+*.zip
+*.tar.bz2
+dist/
+
+# API 密钥，绝对不要提交
+game/ai_key.txt
+ai_key.txt
+.env
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+~*.tmp
+
+# API 密钥
+tools/zhipu_key.txt
+tools/ai_key.txt
+
+# 开发文档（设定、大纲、交接清单、素材大图）：含剧透和协作记录，只在本地保留
+docs/
