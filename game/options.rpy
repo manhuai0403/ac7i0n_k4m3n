@@ -199,6 +199,7 @@ init python:
     # ---- 不打包进发行版 ----
     build.classify('tools/**', None)      # 开发脚本
     build.classify('docs/**', None)       # 设定文档（含剧透）
+    build.classify('screenshots/**', None) # README 用的截图
     build.classify('*.bat', None)         # 本机用的启动脚本
     build.classify('*.ps1', None)
     build.classify('tmp/**', None)

@@ -3,7 +3,7 @@
 # ============================================================
 
 # ---------- 开发开关（发布版全部关掉） ----------
-define SHOW_DEMO_MENU = False     # 主菜单的「节点选择」入口（开发时改回 True）
+define SHOW_DEMO_MENU = True      # 主菜单的「节点选择」入口（按住 Shift 点开始游戏，或右键点开始游戏）
 define DEBUG_SKIP = False         # 跳过序章
 define DEBUG_AUTO = False         # 选项自动选第一项
 
